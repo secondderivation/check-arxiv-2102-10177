@@ -1,0 +1,52 @@
+{
+  "paper": "2102.10177v2",
+  "doi": "10.1093/mnras/stab1801",
+  "checked": "2026-12-14",
+  "paper_files": {
+    "paper": "https://arxiv.org/abs/2102.10177v2",
+    "pdf_sha256": "c2e5f0e8f0eb5c3e0b58630a37f8c94ff6c13d08d8b0e5e038a9f7065562be67",
+    "source_url": "https://arxiv.org/e-print/2102.10177v2",
+    "source_sha256": "44d2a508b41a928888e9f0976b8c1d2e70378bcfe41839fc0019796be7eb1af5"
+  },
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "2382fa326ed1e57163fe72407218fce1416407f5",
+      "sha256": "f22ee1b0f92245220b96776c09dfdff8dd63ab258e080cda4b2af39efe5f96a4",
+      "date": "2026-12-15T09:29:57+00:00"
+    },
+    {
+      "file": "conventions.json",
+      "revision": "2382fa326ed1e57163fe72407218fce1416407f5",
+      "sha256": "a673b67132219327b24cfde2c71bac82c1a21203f07385c6c28d16b36aaf178c",
+      "date": "2026-12-15T09:29:57+00:00"
+    }
+  ],
+  "summary_sources": [
+    {
+      "file": "paper_values.json",
+      "revision": "2382fa326ed1e57163fe72407218fce1416407f5",
+      "sha256": "d4ceeaef20244c961195e5d7abbb9674d6815bc95c3938ba02abe370d5b23e31",
+      "date": "2026-12-15T09:29:57+00:00"
+    },
+    {
+      "file": "REPORT-V6.md",
+      "revision": "1b3537eef2ef1abbde588f0ef1cebc3510b9bf39",
+      "sha256": "0985fdadd4d6a333f0765a934feb72d78feb659dd11b0df67f9bcfa7299fabc7",
+      "date": "2026-12-15T20:01:04+00:00"
+    },
+    {
+      "file": "REVIEW.md",
+      "revision": "af3c73a5c4ab70b2ef281e00920a23be396251c3",
+      "sha256": "2d28035bc7c0621c80c8c47496cfd492e604055b58fd883e3457095d745e4b62",
+      "date": "2026-12-15T23:42:49+01:00"
+    },
+    {
+      "file": "c2.json",
+      "revision": "c2bc234435b1ef25898ba050945328e27505e639",
+      "sha256": "debd232228e1ad7a64b6c93162c0f558ae98492818c7ab736ef253946cdd4fcb",
+      "date": "2026-12-15T10:03:38+00:00"
+    }
+  ],
+  "values_sha256": "4bc2897069119d42d650699bfbb3b7748415e11999f41f20070c0c0eacec68b8"
+}

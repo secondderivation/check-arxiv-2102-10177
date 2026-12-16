@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2102.10177v2"
+version: 0.1.0-rc1
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2102-10177
+references:
+  - type: article
+    title: "The integrated 3-point correlation function of cosmic shear"
+    authors:
+      - name: "A. Halder"
+      - name: "O. Friedrich"
+      - name: "S. Seitz"
+      - name: "T. N. Varga"
+    doi: 10.1093/mnras/stab1801
+    url: https://arxiv.org/abs/2102.10177v2
